@@ -284,14 +284,41 @@ is the reference for what every field does, and
 [Card Anvil's own frames](https://github.com/Card-Anvil/frames) are worked examples of the harder
 ones.
 
+## Starting from a Photoshop template
+
+If your frame already exists as a layered Photoshop file, such as a
+[Proxyshop](https://github.com/Investigamer/Proxyshop) template, frame-kit can build its art for
+you. A JSON recipe says which layers make which piece of art:
+
+```sh
+pnpm psd export frames/<slug>/psd-recipe.json --psd <file.psd> --dump   # Photoshop renders the layers
+pnpm psd assets frames/<slug>/psd-recipe.json                         # build and check the frame's art
+```
+
+`export` needs Windows with Photoshop and the template's fonts installed; `assets` runs anywhere.
+Renders and reports go to `.psd-export/`, which is git-ignored. Commit the recipe and the art,
+but not the PSD. `pnpm exec frame-kit psd --help` lists every option, and the
+[frame-kit README](https://github.com/Card-Anvil/frames/tree/trunk/packages/frame-kit#frame-kit-psd)
+describes the recipe.
+
+### With an AI agent
+
+frame-kit ships agent skills, and this repository is set up to use them through
+[TanStack Intent](https://tanstack.com/intent): `AGENTS.md` tells your agent to run
+`pnpm exec intent list` and load the skill that matches the task. The `psd-import` skill walks an
+agent through writing a recipe, exporting, reading the report, and turning the draft boxes into
+`boxes.ts`. After upgrading `@cardanvil/frame-kit`, the skills update with it. Nothing needs
+re-running.
+
 ## Commands
 
-| Command                     | What it does                  |
-| --------------------------- | ----------------------------- |
-| `pnpm new-frame`            | Scaffold a new frame          |
-| `pnpm studio`               | Edit boxes visually           |
-| `pnpm validate`             | Check every frame             |
-| `pnpm build`                | Pack every frame into `dist/` |
-| `pnpm watch`                | Repack into `dist/` on save   |
-| `pnpm typecheck`            | Type-check                    |
-| `pnpm lint` / `pnpm format` | Tidy the code                 |
+| Command                               | What it does                        |
+| ------------------------------------- | ----------------------------------- |
+| `pnpm new-frame`                      | Scaffold a new frame                |
+| `pnpm studio`                         | Edit boxes visually                 |
+| `pnpm validate`                       | Check every frame                   |
+| `pnpm build`                          | Pack every frame into `dist/`       |
+| `pnpm watch`                          | Repack into `dist/` on save         |
+| `pnpm psd export` / `pnpm psd assets` | Build art from a Photoshop template |
+| `pnpm typecheck`                      | Type-check                          |
+| `pnpm lint` / `pnpm format`           | Tidy the code                       |
