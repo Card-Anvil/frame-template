@@ -4,7 +4,7 @@ import globals from "globals";
 import tseslint from "typescript-eslint";
 
 export default defineConfig([
-  globalIgnores(["dist", "**/*.tsbuildinfo"]),
+  globalIgnores(["dist", "**/*.tsbuildinfo", ".psd-export"]),
   {
     files: ["**/*.ts"],
     extends: [
