@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@cardanvil/frame-kit':
-        specifier: ^0.8.0
-        version: 0.8.0(typescript@6.0.3)(vite@8.4.1(@types/node@24.19.4)(yaml@2.9.1))(zod@4.6.7)
+        specifier: ^0.10.0
+        version: 0.10.0(typescript@6.0.3)(vite@8.4.1(@types/node@24.19.4)(yaml@2.9.1))(zod@4.6.7)
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -195,8 +195,8 @@ importers:
         specifier: ^9.1.7
         version: 9.1.7
       lint-staged:
-        specifier: ^17.6.3
-        version: 17.6.3
+        specifier: ^17.7.0
+        version: 17.7.0
       prettier:
         specifier: ^3.10.2
         version: 3.10.2
@@ -258,8 +258,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@cardanvil/frame-kit@0.8.0':
-    resolution: {integrity: sha512-WsEaDAVSYb0C6bstOGPO1b903ZRZwTlPZZOcp8z18+t31ENbAnP/ZnYFuPO1/rVEhqbtbjWet8wAUW8RVochYw==}
+  '@cardanvil/frame-kit@0.10.0':
+    resolution: {integrity: sha512-Sr4dDY8SHZDNZkdj1YAHvFtDcxivy2aSZtSciQLVnPLX+UApHvbWR0N2gv/3Xsl5/Vr49cXUIdjLOQk3rWtxzw==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -842,8 +842,8 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  lint-staged@17.6.3:
-    resolution: {integrity: sha512-MuBskhLFmGK37UlEVMRS5GrMEE3lDZsnCuI9jF0zlxJ+sTSeNiTKaPcx3ewVmAHYXQmrQZapeVuC1RMpDARWsQ==}
+  lint-staged@17.7.0:
+    resolution: {integrity: sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw==}
     engines: {node: '>=22.22.1'}
     hasBin: true
 
@@ -1123,7 +1123,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@cardanvil/frame-kit@0.8.0(typescript@6.0.3)(vite@8.4.1(@types/node@24.19.4)(yaml@2.9.1))(zod@4.6.7)':
+  '@cardanvil/frame-kit@0.10.0(typescript@6.0.3)(vite@8.4.1(@types/node@24.19.4)(yaml@2.9.1))(zod@4.6.7)':
     dependencies:
       pngjs: 7.0.0
       yazl: 3.3.1
@@ -1622,7 +1622,7 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  lint-staged@17.6.3:
+  lint-staged@17.7.0:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
