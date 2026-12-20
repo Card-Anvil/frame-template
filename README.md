@@ -2,6 +2,15 @@
 
 A starting point for building and publishing your own [Card Anvil](https://cardanvil.com) card frames.
 
+> [!IMPORTANT]
+> **New frames start in Frame Studio now.** [Frame Studio](https://github.com/Card-Anvil/frames/tree/trunk/apps/frame-studio)
+> is a desktop app that makes a repository like this one for you, without installing Node or
+> pnpm. It also adds frames from a choice of layouts, edits them on a canvas, and publishes the
+> repository to GitHub. This template is no longer updated: Frame Studio carries its own copy and
+> keeps the repositories it makes up to date.
+>
+> A repository you already made from this template keeps working, and Frame Studio opens it.
+
 Click **Use this template** to make your own copy, then follow along below.
 
 ---
